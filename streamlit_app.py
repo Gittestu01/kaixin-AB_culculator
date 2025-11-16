@@ -438,11 +438,11 @@ if st.session_state.results is not None and not st.session_state.results.empty:
             x=1
         ),
         height=500,
-        template='plotly_white'
+        template='plotly_white',
+        yaxis=dict(
+            tickformat=','
+        )
     )
-    
-    # 格式化y轴
-    fig.update_yaxis(tickformat=',')
     
     st.plotly_chart(fig, use_container_width=True)
 
